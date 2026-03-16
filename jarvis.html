@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Jarvis AI</title>
+
+<style>
+body{
+background:black;
+color:#00ffff;
+text-align:center;
+font-family:Arial;
+margin-top:80px;
+}
+
+button{
+padding:18px;
+font-size:20px;
+background:#00ffff;
+border:none;
+border-radius:8px;
+}
+
+#text{
+margin-top:30px;
+font-size:22px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>JARVIS AI 🤖</h1>
+
+<button onclick="speak()">Speak</button>
+
+<p id="text">Jarvis Ready...</p>
+
+<script>
+
+function speak(){
+
+let msg = new SpeechSynthesisUtterance("Hello Khush, Jarvis is working.");
+
+window.speechSynthesis.speak(msg);
+
+document.getElementById("text").innerHTML="Jarvis: Hello Khush";
+
+}
+
+</script>
+
+</body>
+</html>
